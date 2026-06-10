@@ -1,0 +1,9 @@
+<!doctype html>
+<title>{% block title %}Secure Task Manager{% endblock %}</title>
+<h1>{% block heading %}Secure Task Manager{% endblock %}</h1>
+<ul>
+  <li><a href="{{ url_for('register') }}">Register</a></li>
+  <li><a href="{{ url_for('login') }}">Login</a></li>
+  <li><a href="{{ url_for('search', q='test') }}">Search tasks</a></li>
+</ul>
+<section>{% block content %}{% endblock %}</section>

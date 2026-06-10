@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CodeAlpha IDS Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>CodeAlpha IDS Dashboard</h1>
+    <p>Real-time Snort alert viewer &mdash; auto-refresh every 5 s</p>
+  </header>
+
+  <main>
+    <section class="kpi">
+      <div class="card"><h3>Total alerts</h3><span id="kpiTotal" class="big">0</span></div>
+      <div class="card"><h3>Top source IP</h3><span id="kpiTopIp" class="big">-</span></div>
+      <div class="card"><h3>Top signature</h3><span id="kpiTopSig" class="big">-</span></div>
+      <div class="card"><h3>Distinct sources</h3><span id="kpiSrc" class="big">0</span></div>
+    </section>
+
+    <section class="charts">
+      <div class="card"><h3>Top 10 signatures</h3><canvas id="sigChart"></canvas></div>
+      <div class="card"><h3>Top 10 source IPs</h3><canvas id="ipChart"></canvas></div>
+      <div class="card"><h3>Protocol distribution</h3><canvas id="protoChart"></canvas></div>
+      <div class="card"><h3>Alerts per hour (last 24 h)</h3><canvas id="hourChart"></canvas></div>
+    </section>
+
+    <section class="card">
+      <h3>Live alert feed (last 100)</h3>
+      <table id="alertTable">
+        <thead>
+          <tr><th>Time</th><th>SID</th><th>Message</th><th>Proto</th><th>Source</th><th>Destination</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

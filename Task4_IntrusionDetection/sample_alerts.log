@@ -1,0 +1,10 @@
+06/10-21:24:11.123456  [**] [1:1000001:1] CODEALPHA Possible Nmap SYN scan [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.1.105:54321 -> 142.250.190.46:443
+06/10-21:24:12.234567  [**] [1:1000001:1] CODEALPHA Possible Nmap SYN scan [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.1.105:54322 -> 142.250.190.46:443
+06/10-21:24:13.345678  [**] [1:1000001:1] CODEALPHA Possible Nmap SYN scan [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.1.105:54323 -> 142.250.190.46:443
+06/10-21:25:01.456789  [**] [1:1000010:1] CODEALPHA SSH brute force (10 fails in 30s) [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {TCP} 203.0.113.55:4444 -> 10.0.0.5:22
+06/10-21:25:02.567890  [**] [1:1000010:1] CODEALPHA SSH brute force (10 fails in 30s) [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {TCP} 203.0.113.55:4445 -> 10.0.0.5:22
+06/10-21:26:14.678901  [**] [1:1000020:1] CODEALPHA SQLi attempt - UNION SELECT [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 198.51.100.7:55555 -> 10.0.0.10:80
+06/10-21:27:09.789012  [**] [1:1000022:1] CODEALPHA XSS attempt [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 198.51.100.7:55556 -> 10.0.0.10:80
+06/10-21:28:00.890123  [**] [1:1000030:1] CODEALPHA Possible Metasploit reverse shell [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 10.0.0.42:5555 -> 203.0.113.99:4444
+06/10-21:29:45.901234  [**] [1:1000004:1] CODEALPHA ICMP ping sweep [**] [Classification: Attempted Information Leak] [Priority: 2] {ICMP} 192.168.1.200 -> 10.0.0.1
+06/10-21:30:00.012345  [**] [1:1000023:1] CODEALPHA Path traversal attempt [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 198.51.100.7:55557 -> 10.0.0.10:80

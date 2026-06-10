@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block heading %}Login{% endblock %}
+{% block content %}
+<form method="post">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <label>Username: <input name="username" required></label><br>
+  <label>Password: <input name="password" type="password" required></label><br>
+  <button type="submit">Login</button>
+</form>
+{% endblock %}

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phishing Awareness Training - CodeAlpha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>Phishing Awareness Training</h1>
+      <p class="subtitle">Don't take the bait. Learn to spot phishing emails, fake websites and social-engineering tricks.</p>
+      <a href="#start" class="cta">Start the training &rarr;</a>
+    </div>
+  </header>
+
+  <nav class="topnav">
+    <div class="container">
+      <a href="#what">What is Phishing?</a>
+      <a href="#recognise">Recognise Emails</a>
+      <a href="#fake-sites">Fake Sites</a>
+      <a href="#social">Social Engineering</a>
+      <a href="#tips">Best Practices</a>
+      <a href="#examples">Real Examples</a>
+      <a href="#quiz">Quiz</a>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- ============== SECTION 1: WHAT IS PHISHING ============== -->
+    <section id="start"></section>
+    <section id="what" class="card">
+      <h2>1. What is Phishing?</h2>
+      <p>
+        <strong>Phishing</strong> is a cyber-attack where criminals impersonate
+        a trusted entity (bank, employer, delivery company, government) to
+        trick you into <em>revealing sensitive data</em> &mdash; passwords,
+        credit-card numbers, OTPs &mdash; or <em>installing malware</em>.
+      </p>
+      <div class="grid-3">
+        <div class="stat">
+          <span class="big">36%</span>
+          <span>of all data breaches involve phishing (<em>Verizon DBIR 2023</em>).</span>
+        </div>
+        <div class="stat">
+          <span class="big">$12B</span>
+          <span>losses reported to the FBI IC3 in 2022 from phishing/BEC.</span>
+        </div>
+        <div class="stat">
+          <span class="big">~2s</span>
+          <span>is the average time to fall for a phishing link.</span>
+        </div>
+      </div>
+      <h3>Common phishing types</h3>
+      <ul class="types">
+        <li><strong>Email phishing</strong> &mdash; mass-mailed scam emails.</li>
+        <li><strong>Spear phishing</strong> &mdash; targeted at a specific person.</li>
+        <li><strong>Whaling</strong> &mdash; spear phishing aimed at executives.</li>
+        <li><strong>Smishing</strong> &mdash; phishing via SMS.</li>
+        <li><strong>Vishing</strong> &mdash; phishing via voice call.</li>
+        <li><strong>Angler phishing</strong> &mdash; abuse of social-media DMs.</li>
+        <li><strong>Clone phishing</strong> &mdash; resend a legitimate email with a malicious link.</li>
+      </ul>
+    </section>
+
+    <!-- ============== SECTION 2: RECOGNISE EMAILS ============== -->
+    <section id="recognise" class="card">
+      <h2>2. Recognise Phishing Emails</h2>
+      <p>Hover before you click. Read every part of the message.</p>
+      <div class="grid-2">
+        <div>
+          <h3>Red flags</h3>
+          <ul class="checklist">
+            <li>Urgent or threatening language ("Account will be closed in 24h!")</li>
+            <li>Mismatched sender domain (e.g. <code>paypa1.com</code>, <code>support@paypal-secure.help</code>)</li>
+            <li>Generic greeting ("Dear Customer")</li>
+            <li>Spelling &amp; grammar mistakes</li>
+            <li>Suspicious attachments (.zip, .iso, .html, macro-enabled Office docs)</li>
+            <li>Links that don't match the visible text (hover to see real URL)</li>
+            <li>Requests for credentials, OTPs or payment</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Anatomy of a phishing email</h3>
+          <pre class="emailbox">
+From:    "PayPal Security" &lt;no-reply@paypa1-security.com&gt;
+To:      you@example.com
+Subject: URGENT! Verify your account within 24 hours
+
+Dear Valued Customer,
+
+We have detected unusual activity on your account.
+Your account has been LIMITED until you verify.
+
+Click here to confirm:  http://paypal-secure-login.tk/verify
+
+Failure to act will result in permanent suspension.
+
+PayPal Security Team</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== SECTION 3: FAKE WEBSITES ============== -->
+    <section id="fake-sites" class="card">
+      <h2>3. Spotting Fake Websites</h2>
+      <ol>
+        <li><strong>Check the URL carefully.</strong>
+          <ul>
+            <li>Look-alike domains: <code>arnazon.com</code>, <code>go0gle.com</code>, <code>microsoft-support.click</code></li>
+            <li>Subdomain tricks: <code>paypal.com.login.attacker.tld</code> &mdash; real domain is on the right!</li>
+            <li>Free TLDs that businesses rarely use: <code>.tk</code>, <code>.ml</code>, <code>.xyz</code></li>
+          </ul>
+        </li>
+        <li><strong>Look for HTTPS &amp; a valid certificate.</strong> A padlock doesn't mean "safe", only "encrypted".</li>
+        <li><strong>Inspect the design.</strong> Blurry logos, broken layout, off-brand colours.</li>
+        <li><strong>Be cautious with shortened links</strong> (<code>bit.ly</code>, <code>tinyurl</code>) &mdash; expand them first.</li>
+        <li><strong>Type the address yourself</strong> instead of clicking links in email/SMS.</li>
+      </ol>
+    </section>
+
+    <!-- ============== SECTION 4: SOCIAL ENGINEERING ============== -->
+    <section id="social" class="card">
+      <h2>4. Social Engineering Tactics</h2>
+      <p>Phishing relies on psychological manipulation. Attackers exploit:</p>
+      <div class="grid-4">
+        <div class="tactic">
+          <h4>Urgency</h4>
+          <p>"Act now or lose access."</p>
+        </div>
+        <div class="tactic">
+          <h4>Authority</h4>
+          <p>Impersonate a CEO, IT admin, police.</p>
+        </div>
+        <div class="tactic">
+          <h4>Fear</h4>
+          <p>"Your account is hacked."</p>
+        </div>
+        <div class="tactic">
+          <h4>Curiosity</h4>
+          <p>"See who viewed your profile."</p>
+        </div>
+        <div class="tactic">
+          <h4>Reward</h4>
+          <p>"You've won a $500 gift card."</p>
+        </div>
+        <div class="tactic">
+          <h4>Helpfulness</h4>
+          <p>"Hi, I'm new here, can you reset my password?"</p>
+        </div>
+        <div class="tactic">
+          <h4>Trust</h4>
+          <p>Use a familiar brand or colleague's name.</p>
+        </div>
+        <div class="tactic">
+          <h4>Scarcity</h4>
+          <p>"Only 3 licenses left, click now!"</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== SECTION 5: BEST PRACTICES ============== -->
+    <section id="tips" class="card">
+      <h2>5. Best Practices &amp; Tips</h2>
+      <div class="grid-2">
+        <div>
+          <h3>Do</h3>
+          <ul class="do">
+            <li>Enable <strong>Multi-Factor Authentication (MFA)</strong> on every account.</li>
+            <li>Use a unique password per site (a password manager helps).</li>
+            <li>Hover links to preview the real URL.</li>
+            <li>Verify sensitive requests via a second channel (call back).</li>
+            <li>Keep your OS, browser and plugins up to date.</li>
+            <li>Report suspicious emails to your IT/Security team.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Don't</h3>
+          <ul class="dont">
+            <li>Don't click links or open attachments from unknown senders.</li>
+            <li>Don't send credentials, OTPs or card numbers by email/chat.</li>
+            <li>Don't trust caller-ID &mdash; numbers can be spoofed.</li>
+            <li>Don't connect unknown USB drives to your computer.</li>
+            <li>Don't reuse the same password across services.</li>
+            <li>Don't disable security warnings "to make it work".</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== SECTION 6: REAL EXAMPLES ============== -->
+    <section id="examples" class="card">
+      <h2>6. Real-World Examples</h2>
+      <table class="examples">
+        <thead>
+          <tr><th>Year</th><th>Campaign</th><th>What happened</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2016</td>
+            <td>US Democratic Party</td>
+            <td>Spear-phishing of John Podesta led to the leak of 50,000 emails.</td>
+          </tr>
+          <tr>
+            <td>2017</td>
+            <td>Google Docs</td>
+            <td>Fake "Google Docs" OAuth app harvested contacts of 1 M users.</td>
+          </tr>
+          <tr>
+            <td>2020</td>
+            <td>Twitter VIP hack</td>
+            <td>Vishing of Twitter staff &rarr; takeover of Obama/Musk/Gates accounts.</td>
+          </tr>
+          <tr>
+            <td>2021</td>
+            <td>Colonial Pipeline</td>
+            <td>One compromised password (no MFA) led to a $4.4 M ransom.</td>
+          </tr>
+          <tr>
+            <td>2023</td>
+            <td>Microsoft 365</td>
+            <td>AI-generated "Microsoft" security alerts bypassed filters at scale.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============== SECTION 7: QUIZ ============== -->
+    <section id="quiz" class="card quiz">
+      <h2>7. Interactive Quiz</h2>
+      <p>Answer 5 questions and get your phishing-awareness score.</p>
+      <form id="quizForm">
+        <ol>
+          <li>
+            <p><strong>You receive an email from "IT-Support" saying your password expires today and you must click a link to keep it. The sender is <code>it@helpdesk-corp.co</code>. What do you do?</strong></p>
+            <label><input type="radio" name="q1" value="a" /> Click the link quickly before it expires.</label>
+            <label><input type="radio" name="q1" value="b" /> Reply with your password to confirm.</label>
+            <label><input type="radio" name="q1" value="c" /> Verify with IT via phone/Slack, and check the sender domain.</label>
+            <label><input type="radio" name="q1" value="d" /> Forward it to all colleagues as a warning.</label>
+          </li>
+          <li>
+            <p><strong>Which of these URLs is most likely a phishing attempt?</strong></p>
+            <label><input type="radio" name="q2" value="a" /> https://www.amazon.com/orders</label>
+            <label><input type="radio" name="q2" value="b" /> https://amazon.com.account-update.info/login</label>
+            <label><input type="radio" name="q2" value="c" /> https://sellercentral.amazon.com</label>
+            <label><input type="radio" name="q2" value="d" /> https://amazon.com</label>
+          </li>
+          <li>
+            <p><strong>Which is the strongest protection against credential theft?</strong></p>
+            <label><input type="radio" name="q3" value="a" /> A long, complex password</label>
+            <label><input type="radio" name="q3" value="b" /> Antivirus software</label>
+            <label><input type="radio" name="q3" value="c" /> Multi-Factor Authentication (MFA)</label>
+            <label><input type="radio" name="q3" value="d" /> A VPN</label>
+          </li>
+          <li>
+            <p><strong>A "CEO" emails you on WhatsApp asking for gift-card codes for a client gift. You should:</strong></p>
+            <label><input type="radio" name="q4" value="a" /> Buy the gift cards &mdash; the CEO is busy.</label>
+            <label><input type="radio" name="q4" value="b" /> Call the CEO on a known number to verify.</label>
+            <label><input type="radio" name="q4" value="c" /> Ask the CEO to send a company email instead.</label>
+            <label><input type="radio" name="q4" value="d" /> Forward to the finance team to handle.</label>
+          </li>
+          <li>
+            <p><strong>You spot a phishing attempt at work. The right action is to:</strong></p>
+            <label><input type="radio" name="q5" value="a" /> Delete the email and ignore it.</label>
+            <label><input type="radio" name="q5" value="b" /> Click the link to see where it goes.</label>
+            <label><input type="radio" name="q5" value="c" /> Report it to your security team / use the "Report Phish" button.</label>
+            <label><input type="radio" name="q5" value="d" /> Reply asking the attacker to stop.</label>
+          </li>
+        </ol>
+        <button type="submit" class="cta">Submit answers</button>
+      </form>
+      <div id="quizResult" class="result hidden"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 CodeAlpha &mdash; Phishing Awareness Training Module. For educational use.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

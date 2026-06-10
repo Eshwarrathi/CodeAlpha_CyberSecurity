@@ -1,0 +1,19 @@
+Run with `bandit -r vulnerable_app/` (install via `pip install bandit`).
+Expected (abbreviated) output:
+
+==2125==  Issue: [B608:hardcoded_sql_expressions] Possible SQL injection
+  Location: vulnerable_app/app.py:41
+  More Info: https://bandit.readthedocs.io/en/latest/plugins/b608_hardcoded_sql_expressions.html
+==2125==  Issue: [B303:blacklist] Use of insecure SHA1 for password hashing
+  Location: vulnerable_app/app.py:28
+==2125==  Issue: [B301:blacklist] Pickle and modules known to be unsafe for deserialisation
+  Location: vulnerable_app/app.py:80
+==2125==  Issue: [B105:hardcoded_password_string] Possible hardcoded password
+  Location: vulnerable_app/app.py:18
+==2125==  Issue: [B201:flask_debug_true] Flask app appears to be run with debug=True
+  Location: vulnerable_app/app.py:19
+
+Total issues (by severity):
+  High:   4
+  Medium: 2
+  Low:    1

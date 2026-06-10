@@ -1,0 +1,159 @@
+/* Phishing Awareness Training - styles */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background: #f3f4f6;
+}
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 1.2rem; }
+
+/* ---------- HERO ---------- */
+.hero {
+  background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+  color: #fff;
+  padding: 4rem 0 3rem;
+  text-align: center;
+}
+.hero h1 { font-size: 2.5rem; margin-bottom: 0.6rem; }
+.hero .subtitle { font-size: 1.15rem; opacity: 0.9; max-width: 720px; margin: 0 auto 1.4rem; }
+.cta {
+  display: inline-block;
+  background: #f59e0b;
+  color: #1f2937;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+.cta:hover { background: #fbbf24; }
+
+/* ---------- NAV ---------- */
+.topnav {
+  background: #1e293b;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.topnav a {
+  color: #e5e7eb;
+  text-decoration: none;
+  padding: 0.9rem 0.8rem;
+  display: inline-block;
+  font-size: 0.92rem;
+}
+.topnav a:hover { color: #f59e0b; }
+
+/* ---------- CARDS ---------- */
+.card {
+  background: #fff;
+  margin: 1.5rem 0;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+.card h2 { color: #1e3a8a; margin-bottom: 0.8rem; border-bottom: 3px solid #f59e0b; padding-bottom: 0.4rem; }
+.card h3 { margin: 1rem 0 0.5rem; color: #111827; }
+.card p, .card li { margin-bottom: 0.5rem; }
+
+/* ---------- GRIDS ---------- */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1rem 0; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 1rem 0; }
+
+@media (max-width: 800px) {
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+}
+
+.stat {
+  background: #f9fafb;
+  padding: 1.1rem;
+  border-left: 4px solid #f59e0b;
+  border-radius: 4px;
+  text-align: center;
+}
+.stat .big { display: block; font-size: 2rem; font-weight: 700; color: #1e3a8a; }
+
+/* ---------- CHECKLIST ---------- */
+.checklist { list-style: none; }
+.checklist li {
+  padding-left: 1.6rem;
+  position: relative;
+}
+.checklist li::before {
+  content: "X";
+  color: #dc2626;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.do, .dont { list-style: none; padding-left: 0; }
+.do li::before  { content: "OK  "; color: #16a34a; font-weight: bold; }
+.dont li::before { content: "X   "; color: #dc2626; font-weight: bold; }
+
+.types li, .tactic {
+  background: #eff6ff;
+  padding: 0.5rem 0.8rem;
+  margin-bottom: 0.4rem;
+  border-radius: 4px;
+}
+.tactic { text-align: center; }
+.tactic h4 { color: #1e3a8a; margin-bottom: 0.2rem; }
+
+/* ---------- EMAIL BOX ---------- */
+.emailbox {
+  background: #1f2937;
+  color: #f9fafb;
+  padding: 1rem;
+  border-radius: 6px;
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+/* ---------- EXAMPLES TABLE ---------- */
+.examples { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+.examples th, .examples td { border: 1px solid #e5e7eb; padding: 0.7rem; text-align: left; vertical-align: top; }
+.examples th { background: #1e3a8a; color: #fff; }
+
+/* ---------- QUIZ ---------- */
+.quiz ol { padding-left: 1.2rem; }
+.quiz li { margin-bottom: 1.4rem; }
+.quiz label {
+  display: block;
+  margin: 0.2rem 0;
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.quiz label:hover { background: #f3f4f6; }
+.quiz code { background: #e5e7eb; padding: 0 0.3rem; border-radius: 3px; font-size: 0.9rem; }
+
+.result {
+  margin-top: 1.5rem;
+  padding: 1.2rem;
+  border-radius: 6px;
+  font-size: 1.05rem;
+}
+.result.pass  { background: #dcfce7; color: #166534; border: 2px solid #16a34a; }
+.result.warn  { background: #fef9c3; color: #854d0e; border: 2px solid #eab308; }
+.result.fail  { background: #fee2e2; color: #991b1b; border: 2px solid #dc2626; }
+.hidden { display: none; }
+
+/* ---------- FOOTER ---------- */
+footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+}

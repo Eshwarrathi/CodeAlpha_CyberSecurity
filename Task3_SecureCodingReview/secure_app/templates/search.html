@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block heading %}Search results for "{{ q }}"{% endblock %}
+{% block content %}
+{% if rows %}
+  <ul>{% for t, b in rows %}<li><strong>{{ t|e }}</strong> &mdash; {{ b|e }}</li>{% endfor %}</ul>
+{% else %}
+  <p>No results.</p>
+{% endif %}
+{% endblock %}
